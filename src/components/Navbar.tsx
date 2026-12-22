@@ -29,16 +29,19 @@ export function Navbar() {
       <div className="flex justify-between items-center w-full px-6 md:px-12 py-4 max-w-7xl mx-auto">
         <button
           onClick={() => scrollToSection("home")}
-          className="flex items-center cursor-pointer"
+          className="group flex items-center gap-3 cursor-pointer"
           aria-label="Balaganesh M. - back to top"
         >
           <img
             src="/assets/logo-mark.png"
-            alt="BalaDev logo"
+            alt=""
             width={48}
             height={48}
-            className="w-10 h-10 md:w-12 md:h-12 rounded-lg shrink-0"
+            className="w-10 h-10 md:w-12 md:h-12 rounded-lg shrink-0 transition-transform duration-300 group-hover:rotate-6"
           />
+          <span className="font-headline font-black text-2xl md:text-3xl tracking-[0.15em] leading-none bg-gradient-to-r from-primary to-tertiary bg-clip-text text-transparent drop-shadow-[0_0_12px_rgba(137,206,255,0.35)]">
+            BALA
+          </span>
         </button>
 
         {/* Desktop Menu - Show from lg (1024px) for better tablet experience */}
